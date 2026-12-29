@@ -18,7 +18,7 @@ httpx==0.28.1
 idna==3.15
 jiter==0.10.0
 notion-client==2.3.0
-oauthlib==4.0.0
+oauthlib==4.0.1
 proto-plus==1.26.1
 protobuf==6.33.5
 pyasn1==0.6.5
